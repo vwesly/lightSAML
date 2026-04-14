@@ -1,5 +1,5 @@
 {
-    "name": "javer/lightsaml",
+    "name": "kewa/lightsaml",
     "license": "MIT",
     "type": "library",
     "description": "Light SAML 2.0 PHP library",
@@ -7,10 +7,10 @@
     "homepage": "https://www.lightsaml.com/",
     "authors": [
         {
-            "name": "Milos Tomic",
-            "email": "tmilos@gmail.com",
-            "homepage": "https://github.com/tmilos/",
-            "role": "Developer"
+            "name": "Vamshi Wesley",
+            "email": "vamshiwesly29@gmail.com",
+            "homepage": "https://github.com/vwesly",
+            "role": "Founder @ Topchunks"
         }
     ],
     "support": {
@@ -29,14 +29,14 @@
         }
     },
     "require": {
-        "php": ">=8.1",
+        "php": ">=8.4",
         "robrichards/xmlseclibs": "^3.0",
-        "symfony/http-foundation": "^5.4 || ^6.0 || ^7.0",
-        "symfony/event-dispatcher": "^5.4 || ^6.0 || ^7.0"
+        "symfony/http-foundation": "^7.0 || ^8.0",
+        "symfony/event-dispatcher": "^7.0 || ^8.0"
     },
     "require-dev": {
-        "symfony/dom-crawler": "^5.4 || ^6.0 || ^7.0",
-        "symfony/css-selector": "^5.4 || ^6.0 || ^7.0",
+        "symfony/dom-crawler": "^7.0 || ^8.0",
+        "symfony/css-selector": "^7.0 || ^8.0",
         "pimple/pimple": "~3.0",
         "phpunit/phpunit": "^9.5",
         "monolog/monolog": "^2.0 || ^3.0"
