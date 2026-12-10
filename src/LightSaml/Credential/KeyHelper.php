@@ -66,7 +66,12 @@ class KeyHelper
             return $key;
         }
 
-        $keyInfo = openssl_pkey_get_details($key->key);
+        // xmlseclibs 3 keeps an OpenSSL key object here, xmlseclibs 4 keeps the PEM text.
+        $material = $key->key;
+        if (is_string($material)) {
+            $material = openssl_pkey_get_public($material) ?: openssl_pkey_get_private($material);
+        }
+        $keyInfo = $material ? openssl_pkey_get_details($material) : false;
         if (false === $keyInfo) {
             throw new LightSamlSecurityException('Unable to get key details from XMLSecurityKey.');
         }
